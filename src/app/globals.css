@@ -1288,3 +1288,111 @@ body {
     transform: translate(-50%, 0);
   }
 }
+
+.qh-auth-pill {
+  position: fixed;
+  right: 1rem;
+  top: 76px;
+  z-index: 45;
+  background-color: var(--sf-surface) !important;
+  border: 1px solid var(--sf-border) !important;
+  color: var(--sf-text) !important;
+  font-weight: 600 !important;
+  font-size: 0.8rem !important;
+  padding: 0.32rem 0.75rem !important;
+  border-radius: 999px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.qh-auth-pill:hover {
+  border-color: var(--sf-primary) !important;
+}
+
+.qh-avatar-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--sf-primary);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qh-avatar-large {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--sf-primary);
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.qh-auth-form,
+.qh-profile-box,
+.qh-saved-users {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.qh-auth-form input {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--sf-border);
+  background-color: var(--sf-bg);
+  color: var(--sf-text);
+  font-size: 0.92rem;
+}
+
+.qh-profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--sf-bg);
+  border: 1px solid var(--sf-border);
+  padding: 0.85rem;
+  border-radius: 12px;
+}
+
+.qh-auth-feedback {
+  background-color: var(--sf-primary-soft);
+  border: 1px solid var(--sf-primary);
+  color: var(--sf-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.qh-auth-error {
+  background-color: rgba(239, 68, 68, 0.14);
+  border: 1px solid #ef4444;
+  color: #f87171;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .qh-auth-pill {
+    top: 92px;
+    right: 0.75rem;
+    padding: 0.25rem 0.6rem !important;
+    font-size: 0.74rem !important;
+  }
+}
